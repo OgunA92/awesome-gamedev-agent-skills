@@ -1,6 +1,6 @@
 ---
 name: canli-ekran-beceri-guncelle
-description: Canlı Ekran projesinde her iş bitiminde, sonuç mesajından önce çalıştır - işten çıkan dersleri, değişen kuralları, yeni bayrak/dosyaları ilgili canli-ekran-* becerisine birkaç satırla ekler, eskiyen bilgiyi siler, becerileri kısa tutar; sonra kendi Öğrenilenler bölümünü günceller.
+description: Canlı Ekran projesinde her iş bitiminde, sonuç mesajından önce çalıştır: işten çıkan dersleri ilgili canli-ekran-* becerisine birkaç satırla ekler, eskiyeni siler, kısa tutar; sonra kendi Öğrenilenler bölümünü günceller.
 ---
 
 # Becerileri güncelle (her işin son adımı)
